@@ -1,0 +1,77 @@
+import java.util.Scanner;
+
+public class Over {
+
+    // Method overloading for integer power
+    int power(int base, int exp) {
+        return (int)Math.pow(base, exp);
+    }
+
+    // Method overloading for double power
+    double power(double base, double exp) {
+        return Math.pow(base, exp);
+    }
+
+    // Method overloading for absolute value
+    int absolute(int num) {
+        return Math.abs(num);
+    }
+
+    double absolute(double num) {
+        return Math.abs(num);
+    }
+
+    public static void main(String args[]) {
+
+        Scanner sc = new Scanner(System.in);
+
+        Over obj = new Over();
+
+        // Integer inputs
+        System.out.print("Enter integer base: ");
+        int intBase = sc.nextInt();
+
+        System.out.print("Enter integer exponent: ");
+        int intExp = sc.nextInt();
+
+        System.out.print("Enter an integer for absolute value: ");
+        int intAbs = sc.nextInt();
+
+        // Double inputs
+        System.out.print("Enter double base: ");
+        double doubleBase = sc.nextDouble();
+
+        System.out.print("Enter double exponent: ");
+        double doubleExp = sc.nextDouble();
+
+        System.out.print("Enter a double for absolute value: ");
+        double doubleAbs = sc.nextDouble();
+
+        // Results
+        System.out.println("\nResults ----");
+
+        System.out.println("Power (int): " +
+                obj.power(intBase, intExp));
+
+        System.out.println("Power (double): " +
+                obj.power(doubleBase, doubleExp));
+
+        System.out.println("Absolute (int): " +
+                obj.absolute(intAbs));
+
+        System.out.println("Absolute (double): " +
+                obj.absolute(doubleAbs));
+
+        // Using Math class static methods
+        System.out.println("Math.pow(): " +
+                Math.pow(intBase, intExp));
+
+        System.out.println("Math.abs(int): " +
+                Math.abs(intAbs));
+
+        System.out.println("Math.abs(double): " +
+                Math.abs(doubleAbs));
+
+        sc.close();
+    }
+}
